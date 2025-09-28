@@ -1,0 +1,12 @@
+CONFIDENCE ANALYSIS SUMMARY
+==================================================
+
+Datasets: 200 samples analyzed
+Error types: Spelling/Grammar and Logical
+Error counts: 3 and 6 errors per sample
+
+KEY FINDINGS:
+• 39.5% of samples showed confidence changes
+• 27.5% showed substantial changes (>0.1)
+• Mean absolute impact: 0.0728
+• Logical errors have 1.2x larger impact
