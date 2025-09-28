@@ -1,1 +1,0 @@
-# Draft writeup for confidence interpretation research
